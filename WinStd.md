@@ -1,7 +1,5 @@
 # Windows で標準地図をダウンロードする方法
 
-～現在作成中です～
-
 0. 留意点
 1. Ruby をインストールする
 2. プロキシ環境の場合、環境変数を調整する
@@ -52,7 +50,9 @@ https://github.com/gsi-cyberjapan/qdltc/archive/gh-pages.zip から、本レポ�
     cd F:\xyz\std
 
 ## 5. 地理院タイル目録をダウンロードする
-【注意】1GB を超える巨大なファイルですので、ダウンロード環境にはご注意ください。
+
+【注意】地理院タイル目録は 1GB を超える巨大なファイルですので、ダウンロードを行うネットワーク環境にはご注意ください。
+
 http://cyberjapandata.gsi.go.jp/xyz/std/mokuroku.csv.gz_ （末尾の _ は除いてください）から、標準地図（std）の地理院タイル目録をダウンロードし、qdltc.rb と同じフォルダ（上記の例では F:\xyz\std ）に置いてください。
 
 ## 6. qdltc.rb を実行する
